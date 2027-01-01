@@ -1,6 +1,6 @@
 # My Study Planner – To-Do App
 
-## Project Overview
+## Project Overview 
 
 My Study Planner is a responsive To-Do Application developed as part of the Week 3 project assignment.
 
