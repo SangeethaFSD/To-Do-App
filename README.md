@@ -120,12 +120,3 @@ Open `index.html` using the VS Code Live Server extension.
 - Array methods (`push`, `filter`, `map`)
 - Template literals
 
-## Note
-
-Tasks are currently stored in a JavaScript array. They will reset when the browser page is refreshed.
-
-## Conclusion
-
-This project demonstrates the use of HTML, CSS, Tailwind CSS and JavaScript to build a responsive and interactive To-Do Application.
-
-**Project:** Week 3 – My Study Planner (To-Do App)
